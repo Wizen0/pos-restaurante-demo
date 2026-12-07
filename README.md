@@ -6,6 +6,8 @@ Un mostrador sencillo para un restaurante ficticio. La interfaz muestra un menú
 
 ## Pruébalo
 
+[Abre la demo interactiva en tu navegador](https://wizen0.github.io/pos-restaurante-demo/). Si prefieres ejecutarla localmente, sigue los pasos de abajo.
+
 Necesitas Node.js 22.12+ (rama 22) o Node.js 24, y npm.
 
 ```bash
